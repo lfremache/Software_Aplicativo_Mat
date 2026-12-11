@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aprende bases de datos y seguridad con lecciones visuales y actividades interactivas.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Aprende Bases de Datos y Seguridad</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><ellipse cx="16" cy="7" rx="10" ry="4"></ellipse><path d="M6 7v8c0 2.2 4.5 4 10 4s10-1.8 10-4V7M6 15v8c0 2.2 4.5 4 10 4s10-1.8 10-4v-8"></path><path d="M6 15c0 2.2 4.5 4 10 4s10-1.8 10-4"></path></svg>
+        </span>
+        <span>Data<span class="brand-accent">Lab</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#temas">Temas</a>
+        <a href="#evaluacion">Evaluación</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> AULA DIGITAL · RUTA DE APRENDIZAJE</span>
+          <h1>Aprende Bases de Datos <span>y Seguridad</span></h1>
+          <p>Explora conceptos esenciales, entiende cómo se conectan y pon a prueba lo que sabes con actividades interactivas.</p>
+          <div class="team-members">
+            <h2>Integrantes</h2>
+            <ul>
+              <li>Lenin Fabricio Remache Roldan</li>
+              <li>Dario Alejandro Guzman Pulgarin</li>
+              <li>Diego Alexander Cabrera Carrion</li>
+              <li>Boris Xavier Viracocha Barros</li>
+            </ul>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#temas">Comenzar a aprender <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#evaluacion">Ir a la evaluación <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✦</span> 3 temas · Lecciones visuales · Quiz interactivo</div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustración de una base de datos protegida">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="floating-tag tag-top"><span class="status-dot"></span> Sistema protegido</div>
+          <div class="database-art">
+            <div class="db-layer db-layer-back"></div>
+            <div class="db-layer db-layer-middle"></div>
+            <div class="db-layer db-layer-front"><span class="db-line"></span><span class="db-line short"></span></div>
+            <div class="shield-art"><svg viewBox="0 0 64 72" aria-hidden="true"><path d="M32 4 55 13v18c0 16-9.8 28.5-23 37C18.8 59.5 9 47 9 31V13L32 4Z"></path><path d="m22 35 7 7 14-16"></path></svg></div>
+          </div>
+          <div class="floating-tag tag-bottom"><span aria-hidden="true">↻</span> Respaldo listo</div>
+          <div class="visual-caption">Datos seguros. Decisiones inteligentes.</div>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <span>APRENDE A TU RITMO</span><span class="hero-rule"></span><span>CONCEPTOS + PRÁCTICA</span><span class="hero-rule"></span><span>PARA PRINCIPIANTES</span>
+      </div>
+    </section>
+
+    <section class="topics-section section-wrap" id="temas">
+      <div class="section-heading">
+        <div><span class="eyebrow">TU RUTA DE APRENDIZAJE</span><h2>Explora los temas</h2></div>
+        <p>Selecciona una tarjeta para abrir la lección. Cada tema incluye conceptos clave, ejemplos y un diagrama visual.</p>
+      </div>
+      <div class="topic-cards" role="tablist" aria-label="Temas de aprendizaje">
+        <button class="topic-card active" type="button" role="tab" id="tab-backup" aria-controls="panel-backup" aria-selected="true" data-topic="backup">
+          <span class="card-topline"><span class="topic-icon backup-icon" aria-hidden="true">↻</span><span class="card-number">01 / 03</span></span>
+          <span class="card-title">Resguardo y<br>restauración</span>
+          <span class="card-desc">Protege tus datos y recupéralos cuando más lo necesites.</span>
+          <span class="card-link">Explorar tema <span aria-hidden="true">→</span></span>
+        </button>
+        <button class="topic-card" type="button" role="tab" id="tab-cms" aria-controls="panel-cms" aria-selected="false" data-topic="cms" tabindex="-1">
+          <span class="card-topline"><span class="topic-icon cms-icon" aria-hidden="true">⌘</span><span class="card-number">02 / 03</span></span>
+          <span class="card-title">Seguridad<br>CMS</span>
+          <span class="card-desc">Reduce riesgos en los sistemas que gestionan contenido web.</span>
+          <span class="card-link">Explorar tema <span aria-hidden="true">→</span></span>
+        </button>
+        <button class="topic-card" type="button" role="tab" id="tab-relations" aria-controls="panel-relations" aria-selected="false" data-topic="relations" tabindex="-1">
+          <span class="card-topline"><span class="topic-icon relation-icon" aria-hidden="true">⌘</span><span class="card-number">03 / 03</span></span>
+          <span class="card-title">Tablas y llaves<br>foráneas</span>
+          <span class="card-desc">Descubre cómo se organiza y relaciona la información.</span>
+          <span class="card-link">Explorar tema <span aria-hidden="true">→</span></span>
+        </button>
+      </div>
+
+      <div class="lesson-panels">
+        <article class="lesson-panel active" id="panel-backup" role="tabpanel" aria-labelledby="tab-backup" tabindex="0">
+          <div class="lesson-heading">
+            <div><span class="lesson-kicker">TEMA 1 · DISPONIBILIDAD DE DATOS</span><h3>Resguardo y restauración de base de datos</h3></div>
+            <span class="lesson-badge">⏱ 5 min de lectura</span>
+          </div>
+          <div class="lesson-grid">
+            <div class="lesson-copy">
+              <p class="lead">Un respaldo es una copia de los datos guardada por separado para poder recuperarlos ante una pérdida, un error o un incidente.</p>
+              <div class="content-block">
+                <h4>¿Por qué es importante?</h4>
+                <p>Un fallo de hardware, un error humano, un ataque o una actualización defectuosa pueden afectar la información. Los respaldos reducen el tiempo de interrupción y ayudan a volver a un estado conocido.</p>
+              </div>
+              <div class="content-block">
+                <h4>Tipos de respaldo</h4>
+                <div class="mini-cards">
+                  <div class="mini-card"><strong>Completo</strong><span>Copia todos los datos. Es sencillo de restaurar, pero ocupa más espacio y tiempo.</span></div>
+                  <div class="mini-card"><strong>Incremental</strong><span>Guarda los cambios desde el último respaldo. Ahorra espacio; la recuperación combina varias copias.</span></div>
+                  <div class="mini-card"><strong>Diferencial</strong><span>Guarda cambios desde el último respaldo completo. Equilibra rapidez y espacio.</span></div>
+                </div>
+              </div>
+            </div>
+            <aside class="diagram-card">
+              <div class="diagram-title"><span>FLUJO DE RECUPERACIÓN</span><span class="diagram-live"><i></i> PROCESO</span></div>
+              <div class="backup-diagram" aria-label="Base de datos, respaldo almacenado y restauración">
+                <div class="flow-node"><span class="flow-icon">▤</span><strong>Base de datos</strong><small>Datos originales</small></div>
+                <div class="flow-arrow"><span>→</span><small>crear copia</small></div>
+                <div class="flow-node backup-node"><span class="flow-icon">▣</span><strong>Respaldo</strong><small>Ubicación segura</small></div>
+                <div class="flow-arrow restore-arrow"><span>←</span><small>recuperar</small></div>
+                <div class="flow-node restored-node"><span class="flow-icon">✓</span><strong>Restauración</strong><small>Servicio activo</small></div>
+              </div>
+              <div class="diagram-tip"><span aria-hidden="true">↗</span><p><strong>Ejemplo:</strong> si una actualización daña una tabla, restaura una copia validada y aplica los cambios posteriores disponibles.</p></div>
+            </aside>
+          </div>
+          <div class="takeaway"><span>IDEA CLAVE</span><p>Un respaldo que nunca se ha probado no garantiza una recuperación. Programa copias, protégelas y ensaya la restauración.</p></div>
+        </article>
+
+        <article class="lesson-panel" id="panel-cms" role="tabpanel" aria-labelledby="tab-cms" tabindex="0" hidden>
+          <div class="lesson-heading">
+            <div><span class="lesson-kicker">TEMA 2 · PROTECCIÓN WEB</span><h3>Seguridad en sistemas CMS</h3></div>
+            <span class="lesson-badge">⏱ 5 min de lectura</span>
+          </div>
+          <div class="lesson-grid">
+            <div class="lesson-copy">
+              <p class="lead">Un CMS (sistema de gestión de contenidos) permite crear y mantener sitios web sin tener que programar cada página desde cero.</p>
+              <div class="content-block">
+                <h4>¿Por qué protegerlo?</h4>
+                <p>El CMS suele gestionar cuentas, publicaciones, archivos y extensiones. Si se compromete, alguien podría alterar el sitio, acceder a información o interrumpir el servicio.</p>
+              </div>
+              <div class="content-block">
+                <h4>Riesgos frecuentes</h4>
+                <div class="risk-list">
+                  <div><span class="risk-number">01</span><p><strong>Software desactualizado</strong><br>Versiones antiguas pueden contener fallas ya corregidas.</p></div>
+                  <div><span class="risk-number">02</span><p><strong>Credenciales débiles</strong><br>Contraseñas reutilizadas o acceso sin protección adicional.</p></div>
+                  <div><span class="risk-number">03</span><p><strong>Extensiones inseguras</strong><br>Complementos abandonados o de procedencia dudosa.</p></div>
+                  <div><span class="risk-number">04</span><p><strong>Entradas sin validar</strong><br>Formularios mal protegidos pueden facilitar inyección o scripts no deseados.</p></div>
+                </div>
+              </div>
+            </div>
+            <aside class="diagram-card cms-diagram-card">
+              <div class="diagram-title"><span>CAPAS DE DEFENSA</span><span class="diagram-live"><i></i> EN LÍNEA</span></div>
+              <div class="cms-diagram" aria-label="Capas de seguridad que protegen un sitio CMS">
+                <div class="cms-shield"><span class="cms-lock">⌑</span><strong>CMS</strong><small>Contenido y usuarios</small></div>
+                <div class="defense-list">
+                  <div><span>01</span><p><strong>Acceso</strong><small>Contraseñas únicas + MFA</small></p><b>✓</b></div>
+                  <div><span>02</span><p><strong>Actualizaciones</strong><small>CMS y extensiones al día</small></p><b>✓</b></div>
+                  <div><span>03</span><p><strong>Protección</strong><small>HTTPS + permisos mínimos</small></p><b>✓</b></div>
+                  <div><span>04</span><p><strong>Recuperación</strong><small>Respaldos y monitoreo</small></p><b>✓</b></div>
+                </div>
+              </div>
+              <div class="diagram-tip"><span aria-hidden="true">↗</span><p><strong>Buena práctica:</strong> instala solo lo necesario, desde fuentes confiables, y elimina lo que ya no uses.</p></div>
+            </aside>
+          </div>
+          <div class="takeaway"><span>IDEA CLAVE</span><p>La seguridad es un hábito continuo: actualiza, limita permisos, protege accesos y conserva respaldos comprobados.</p></div>
+        </article>
+
+        <article class="lesson-panel" id="panel-relations" role="tabpanel" aria-labelledby="tab-relations" tabindex="0" hidden>
+          <div class="lesson-heading">
+            <div><span class="lesson-kicker">TEMA 3 · ORGANIZACIÓN DE DATOS</span><h3>Tablas y llaves foráneas</h3></div>
+            <span class="lesson-badge">⏱ 5 min de lectura</span>
+          </div>
+          <div class="lesson-grid">
+            <div class="lesson-copy">
+              <p class="lead">Una tabla organiza información en columnas (campos) y filas (registros), como una hoja de cálculo estructurada.</p>
+              <div class="content-block">
+                <h4>Dos llaves fundamentales</h4>
+                <div class="key-definitions">
+                  <div class="key-definition"><span class="key-symbol primary-key">PK</span><p><strong>Clave primaria</strong><br>Identifica cada fila de forma única. No se repite y no debe quedar vacía.</p></div>
+                  <div class="key-definition"><span class="key-symbol foreign-key">FK</span><p><strong>Clave foránea</strong><br>Apunta a una clave de otra tabla para conectar registros y mantener su integridad.</p></div>
+                </div>
+              </div>
+              <div class="content-block">
+                <h4>Ejemplo: clientes y pedidos</h4>
+                <p>Cada cliente tiene un <code>cliente_id</code> único. La tabla de pedidos guarda ese identificador como clave foránea. Así sabemos quién realizó cada pedido, sin repetir todos sus datos.</p>
+              </div>
+            </div>
+            <aside class="diagram-card relation-diagram-card">
+              <div class="diagram-title"><span>RELACIÓN ENTRE TABLAS</span><span class="diagram-live"><i></i> 1 A MUCHOS</span></div>
+              <div class="tables-diagram" aria-label="Tabla Clientes relacionada con tabla Pedidos por una clave primaria y una clave foránea">
+                <div class="db-table">
+                  <div class="db-table-head"><span class="table-glyph">▦</span> CLIENTES</div>
+                  <div class="db-row highlighted"><span class="key-label">PK</span><strong>cliente_id</strong><span class="data-type">INT</span></div>
+                  <div class="db-row"><span></span>nombre<span class="data-type">TEXT</span></div>
+                  <div class="db-row"><span></span>correo<span class="data-type">TEXT</span></div>
+                </div>
+                <div class="relation-line"><span class="one">1</span><span class="line"></span><span class="many">∞</span></div>
+                <div class="db-table">
+                  <div class="db-table-head"><span class="table-glyph">▦</span> PEDIDOS</div>
+                  <div class="db-row highlighted"><span class="key-label">PK</span><strong>pedido_id</strong><span class="data-type">INT</span></div>
+                  <div class="db-row foreign-row"><span class="key-label fk-label">FK</span><strong>cliente_id</strong><span class="data-type">INT</span></div>
+                  <div class="db-row"><span></span>fecha<span class="data-type">DATE</span></div>
+                </div>
+              </div>
+              <div class="diagram-tip"><span aria-hidden="true">↗</span><p><strong>Lee la relación:</strong> un cliente puede tener muchos pedidos; cada pedido pertenece a un cliente.</p></div>
+            </aside>
+          </div>
+          <div class="takeaway"><span>IDEA CLAVE</span><p>Las claves primarias identifican; las foráneas relacionan. Juntas ayudan a evitar datos duplicados o referencias inválidas.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="evaluation-section" id="evaluacion">
+      <div class="evaluation-inner">
+        <div class="evaluation-intro">
+          <span class="eyebrow">AHORA TE TOCA A TI</span>
+          <h2>¿Cuánto has aprendido?</h2>
+          <p>Responde preguntas de opción múltiple y verdadero o falso sobre los tres temas. ¡Puedes intentarlo de nuevo!</p>
+          <div class="quiz-stats"><div><strong>09</strong><span>preguntas</span></div><div><strong>03</strong><span>temas</span></div><div><strong>∞</strong><span>intentos</span></div></div>
+          <div class="evaluation-decoration" aria-hidden="true"><span>?</span><i></i><b></b></div>
+        </div>
+        <div class="quiz-card">
+          <div class="quiz-header">
+            <div><span class="quiz-label">EVALUACIÓN GENERAL</span><h3>Reto de conocimientos</h3></div>
+            <span class="quiz-counter" id="quiz-counter">Pregunta 1 de 9</span>
+          </div>
+          <div class="progress-track" aria-label="Progreso del cuestionario"><div class="progress-fill" id="progress-fill"></div></div>
+          <div id="quiz-content" aria-live="polite"></div>
+          <div class="quiz-footer">
+            <span class="quiz-hint" id="quiz-hint">Elige la respuesta que consideres correcta.</span>
+            <button class="button button-primary quiz-next" id="quiz-next" type="button" disabled>Siguiente <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="quiz-result" id="quiz-result" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-banner">
+      <div class="closing-icon" aria-hidden="true">✦</div>
+      <div><span class="eyebrow">SIGUE EXPLORANDO</span><h2>El conocimiento protege tus datos.</h2><p>Repasa los temas siempre que lo necesites y comparte lo aprendido.</p></div>
+      <a class="button button-outline" href="#temas">Volver a los temas <span aria-hidden="true">↑</span></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">▤</span><span>Data<span class="brand-accent">Lab</span></span></a>
+      <p>Aprender hoy. Proteger los datos siempre.</p>
+      <span class="footer-copy">© <span id="current-year"></span> · Recurso educativo</span>
+    </div>
+  </footer>
+</body>
+</html>
